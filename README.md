@@ -218,11 +218,3 @@ Event delegation is a fundamentally different mental model — instead of "each 
 Virtualization is the practical production solution: it combines React's maintainability with performance characteristics close to native DOM, at the cost of slightly more complex scroll mathematics.
 
 ---
-
-## Screenshots
-
-*(Run the application and visit each tab to observe live performance metrics)*
-
----
-
-*Built with React 18 · TypeScript · Vite · @tanstack/react-virtual*
